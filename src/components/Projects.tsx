@@ -13,11 +13,6 @@ const projects = [
     tags: ['React', 'Cypress', 'Jest', 'Swagger'],
   },
   {
-    title: 'Data Drift & Analytics Workflow',
-    description: 'Performed data cleaning, EDA, and visualization to generate insights for business reporting.',
-    tags: ['Python', 'pandas', 'PyTorch', 'Data Analytics'],
-  },
-  {
     title: 'Web Application Security Assessment',
     description:
       'Identified and analyzed web vulnerabilities using DVWA. Assessed risks based on OWASP criteria and proposed fixes/mitigations.',
