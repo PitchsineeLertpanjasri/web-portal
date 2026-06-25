@@ -32,6 +32,10 @@
   }
 }
 
+html {
+  scroll-padding-top: 5rem;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #9ca3af;
