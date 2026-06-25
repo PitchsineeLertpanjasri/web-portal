@@ -5,6 +5,7 @@ import ProjectsPage from './pages/ProjectsPage'
 import Certificates from './pages/Certificates'
 import Navbar from './components/Navbar'
 
+//try edit
 function App() {
   return (
     <BrowserRouter>
